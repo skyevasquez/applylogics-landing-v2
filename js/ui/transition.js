@@ -42,7 +42,7 @@ export function reveal({ delay = 0 } = {}) {
       delay,
       stagger: { amount: 0.62, grid: [rows, cols], from: "random", ease: "power1.in" },
       onComplete: () => {
-        el.innerHTML = "";
+        el.replaceChildren();
         cells = [];
         resolve();
       },
@@ -91,7 +91,7 @@ export function initPageLinks() {
   window.addEventListener("pageshow", (e) => {
     if (e.persisted && el) {
       el.classList.remove("is-covering");
-      el.innerHTML = "";
+      el.replaceChildren();
       document.documentElement.classList.remove("is-arriving");
     }
   });
