@@ -1,0 +1,89 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T16:47:38.581Z",
+        "reason": "agent: flagged rows/sections set padding via clamp() or padding-block on bordered editorial rows; spot-checked hero__foot, svc, stat, rule-row, brief-section, contact-channel all have 1-2.5rem insets"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "contact.html"
+        ],
+        "createdAt": "2026-12-02T16:47:38.600Z",
+        "reason": "agent: flagged rows/sections set padding via clamp() or padding-block on bordered editorial rows; spot-checked hero__foot, svc, stat, rule-row, brief-section, contact-channel all have 1-2.5rem insets"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-12-02T16:47:38.618Z",
+        "reason": "agent: 'BC' is 0.3em of clamp(7rem,34vw,30rem) = >=33.6px; detector resolves clamp() as 16px"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T16:47:38.635Z",
+        "reason": "agent: 1.02 is .manifesto__text, display type at clamp(2rem,5.6vw,6rem); 1.20/1.24 match no declared line-height (likely clamp() resolution); the one real small-text case (.ex-agt-steps em) was raised to 1.4"
+      },
+      {
+        "rule": "overused-font",
+        "value": "mona sans",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T16:54:27.994Z",
+        "reason": "user confirmed 2026-12-02: redesign brand fonts"
+      },
+      {
+        "rule": "overused-font",
+        "value": "mona sans",
+        "files": [
+          "contact.html"
+        ],
+        "createdAt": "2026-12-02T16:54:28.020Z",
+        "reason": "user confirmed 2026-12-02: redesign brand fonts"
+      },
+      {
+        "rule": "overused-font",
+        "value": "mona sans",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-12-02T16:54:28.045Z",
+        "reason": "user confirmed 2026-12-02: redesign brand fonts"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T16:54:28.068Z",
+        "reason": "user confirmed 2026-12-02: redesign brand fonts"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "contact.html"
+        ],
+        "createdAt": "2026-12-02T16:54:28.098Z",
+        "reason": "user confirmed 2026-12-02: keep the 'New Project brief' label above the contact h1"
+      }
+    ]
+  }
+}

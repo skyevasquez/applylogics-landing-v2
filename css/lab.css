@@ -789,11 +789,11 @@
 }
 .ex-agt-steps li em {
   grid-column: 1 / -1;
-  min-height: 2.5em;
+  min-height: 2.8em;
   font-family: var(--font-display);
   font-style: normal;
   font-size: 0.8125rem;
-  line-height: 1.25;
+  line-height: 1.4;
   color: var(--bone-3);
   overflow-wrap: anywhere;
 }
