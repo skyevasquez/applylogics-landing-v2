@@ -83,6 +83,78 @@
         ],
         "createdAt": "2026-12-02T16:54:28.098Z",
         "reason": "user confirmed 2026-12-02: keep the 'New Project brief' label above the contact h1"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "variants/manual/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.009Z",
+        "reason": "agent: uncoated manual-paper ground is the chosen world's material (Owner's Manual direction)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "variants/planes/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.028Z",
+        "reason": "agent: poster paper ground is the Plane Portrait world's material"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "variants/work-order/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.043Z",
+        "reason": "agent: 'Description of work' is a printed form field label, intrinsic to the work-order form"
+      },
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "variants/standard/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.058Z",
+        "reason": "agent: canon variant deliberately executes the category standard"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "variants/planes/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.073Z",
+        "reason": "agent: 1.02 leading is on single-line display numerals"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "variants/standard/index.html"
+        ],
+        "createdAt": "2026-11-21T03:03:39.087Z",
+        "reason": "agent: 1.18 leading is on the multi-line display headline only"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "variants/work-order/index.html"
+        ],
+        "createdAt": "2026-11-21T03:12:24.034Z",
+        "reason": "agent: 'Description of work' / 'Authorize work' are printed form field labels intrinsic to the work-order form"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "variants/r4/05-gainesville/index.html"
+        ],
+        "createdAt": "2026-11-21T17:51:53.842Z",
+        "reason": "Design brief 05-gainesville: Sentient italic mixed with roman is the magazine display, not a SaaS hero"
       }
     ]
   }
