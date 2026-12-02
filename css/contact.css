@@ -283,7 +283,7 @@ html.js:not(.is-ready):not(.no-boot) [data-in] {
 .brief-tag {
   margin-left: auto;
   color: var(--bone-3);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 .brief-tag:not(.brief-tag--opt)::before {
   content: "* ";
@@ -489,7 +489,7 @@ html.js:not(.is-ready):not(.no-boot) [data-in] {
 }
 .brief-glyph__kicker {
   color: var(--bone-3);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 .brief-glyph__label {
   color: var(--bone-2);
