@@ -124,8 +124,7 @@ async function boot() {
   /* Settle the intro before any awaits: the overlay is on screen from first
      paint, so either run (and scroll-lock) it now or take it down now. */
   const loader = $("#loader");
-  let markReady;
-  const ready = new Promise((r) => (markReady = r));
+  const { promise: ready, resolve: markReady } = Promise.withResolvers();
   let intro;
   if (motion && !arriving && !location.hash) {
     intro = runLoader(ready);
