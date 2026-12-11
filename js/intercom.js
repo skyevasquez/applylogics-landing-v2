@@ -22,7 +22,9 @@ const INTERCOM_API_BASE = "https://api-iam.intercom.io";
      that never scroll, tap or type don't load the Messenger, so they create no
      Intercom visitors or conversations. This is friction, not a lock: bots that
      fake input still get through, so pair it with Intercom's own settings. */
-  var events = ["pointerdown", "keydown", "touchstart", "scroll", "wheel"];
+  /* "click" covers assistive tech and voice control, which can click with no
+     pointer or key event before it. */
+  var events = ["pointerdown", "keydown", "touchstart", "click", "scroll", "wheel"];
   var loaded = false;
   var load = function () {
     if (loaded) return;
@@ -33,6 +35,13 @@ const INTERCOM_API_BASE = "https://api-iam.intercom.io";
     s.src = "https://widget.intercom.io/widget/" + INTERCOM_APP_ID;
     document.head.appendChild(s);
   };
+  /* This script is deferred, so a visitor may already have tapped, typed or
+     scrolled before it ran. Those events are gone; check for their traces. */
+  var activation = navigator.userActivation;
+  if ((activation && activation.hasBeenActive) || w.scrollY > 0) {
+    load();
+    return;
+  }
   events.forEach(function (e) {
     w.addEventListener(e, load, { capture: true, passive: true });
   });
