@@ -1,6 +1,6 @@
 /* Intercom Messenger (chat bubble). Paste the workspace App ID from
    Intercom → Settings → Installation → Web. Left empty, nothing loads. */
-const INTERCOM_APP_ID = "";
+const INTERCOM_APP_ID = "yh3ewtrb";
 /* US workspaces: api-iam.intercom.io · EU: api-iam.eu.intercom.io · AU: api-iam.au.intercom.io */
 const INTERCOM_API_BASE = "https://api-iam.intercom.io";
 
