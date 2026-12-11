@@ -268,7 +268,7 @@ function initBrief(form) {
       celebrate();
       say("Brief copied. Paste it into an email to " + TO + " and we'll respond within one business day.", "ok");
     } else {
-      say("Couldn't reach the clipboard on this device. Email " + TO + " or call 352-718-9664 and we'll take it from there.", "error");
+      say("Couldn't reach the clipboard on this device. Email " + TO + " or call 352-614-6447 and we'll take it from there.", "error");
     }
   });
 
