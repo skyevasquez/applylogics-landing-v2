@@ -606,6 +606,9 @@ html.js:not(.is-ready):not(.no-boot) [data-in] {
 /* ---------- Slim footer ---------- */
 .contact-footer {
   padding-top: clamp(2rem, 4vw, 3rem);
+  /* room below the last row so the Intercom chat bubble (fixed bottom-right,
+     about 48–60px tall, 20px up) never sits on the "Back home" link */
+  padding-bottom: 5.5rem;
 }
 .contact-footer .footer__bottom {
   margin-top: clamp(1.5rem, 3vw, 2rem);
