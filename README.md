@@ -50,4 +50,4 @@ node serve.js          # http://localhost:8643
 
 - Honors `prefers-reduced-motion`: no smooth scroll, no pinned scenes, no WebGL; all content stays readable.
 - Works without JavaScript and without WebGL (the eras fall back to 2D pixel glyphs).
-- To change contact details, search for `352-718-9664` and `Ocala` across `index.html`, `contact.html` and `js/contact.js`.
+- To change contact details, search for `352-614-6447` and `Ocala` across `index.html`, `contact.html` and `js/contact.js`.
